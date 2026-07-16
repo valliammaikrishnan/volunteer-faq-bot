@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Elm & Fifth Community Garden — Volunteer Info Bot (Demo)</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<div class="app">
+  <div class="demo-tag">Demo project — fictional organization, not affiliated with any real garden or nonprofit</div>
+
+  <div class="header">
+    <h1>Elm & Fifth Community Garden</h1>
+    <p>Ask about volunteering — shifts, what to bring, or how to sign up.</p>
+  </div>
+
+  <div class="chips" id="chips">
+    <button class="chip" data-q="When are volunteer shifts?">When are shifts?</button>
+    <button class="chip" data-q="Do I need any gardening experience?">Do I need experience?</button>
+    <button class="chip" data-q="What should I bring on my first day?">What should I bring?</button>
+    <button class="chip" data-q="How do I sign up?">How do I sign up?</button>
+  </div>
+
+  <div class="chat" id="chat">
+    <div class="msg bot">Hi! I'm the Elm & Fifth volunteer assistant. Ask me about shifts, what to bring, or how to get started.</div>
+  </div>
+
+  <div class="input-row">
+    <input type="text" id="input" placeholder="Ask a question…" autocomplete="off" />
+    <button id="send">Send</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
